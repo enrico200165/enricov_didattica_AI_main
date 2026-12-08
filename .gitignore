@@ -117,3 +117,4 @@ docker-compose.override.yml
 *.log
 *.bak
 *.orig
+date.txt
